@@ -1,0 +1,97 @@
+/* Requirement: Google Font (Roboto) */
+body {
+    font-family: 'Roboto', sans-serif;
+    /* Requirement: Background Color */
+    background-color: #f0f2f5;
+    /* Requirement: Color */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Requirement: Font Size */
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Form Styles */
+.search-box {
+    text-align: center;
+    margin-bottom: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 60%;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Button Styles */
+.btn {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.secondary {
+    background-color: #95a5a6;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.add-btn {
+    background-color: #27ae60;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Grid Layout for Books */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    max-width: 100px;
+    height: auto;
+}
+
+.comment {
+    background: #fff3cd;
+    padding: 5px;
+    border-radius: 5px;
+    font-style: italic;
+}
